@@ -1,0 +1,251 @@
+body{
+    padding: 0;
+    margin: 0;
+    background-color: white;
+}
+.div-one{
+color:blue;
+margin-left: 10px;
+}
+a{
+    text-decoration: none;
+    font-family: sans-serif;
+    font-size: 20px;
+    text-align: center;
+}
+li{
+    list-style-type: none;
+    text-align: center ;
+   margin-left: 40px;
+   padding: 10px;
+}
+nav{
+    display: flex;
+
+}
+ul{
+    display: flex;
+    
+}
+header{
+    display: flex;
+    z-index: 1;
+    top: 0;
+    border: dotted;
+    position: sticky;
+    align-self: center;
+    justify-content: space-around;
+    margin-left: -90px;
+    background-color: white;
+    box-shadow: 10px 10px 10px 5px rgb(221, 214, 214);
+}
+.sec-one h1{
+margin-top: 100px;
+font-weight: bold;
+}
+.sec-one p{
+    margin-top: 10px;
+    margin-left: 10px;
+    font-size: 17px;
+}
+.but{
+    font-size: 20px;
+    background-color: white;
+    border: 2px solid blue;
+    padding: 8px;
+    color: black;
+    border-radius: 10px
+}
+.but:hover{
+    font-size: 20px;
+    color: white;
+    margin-left: 10px;
+    cursor: pointer;
+    background-color: rgb(0, 51, 255);
+    padding: 5px;
+    border-radius: 10px
+}
+.sec-one{
+    display: flex;
+    justify-content: center;
+    }
+    .sec-one img{
+    margin-left: 200px;
+    height: 300px;
+    margin-top: 10px;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-top: 70px;
+    }
+    .sec-one h1{
+        color: black;
+        font-size: 40px;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    .sec-two{
+        justify-content: space-around;
+        align-items: center;
+    }
+    .sec-two img{
+       width: 200px;
+       height: 200px; 
+     margin-left: 10px;
+     border-radius: 20px 10px 20px ;
+    }
+    .sec-two img:hover{
+        width: 200px;
+        height: 200px; 
+      margin-left: 10px;
+      border-radius: 20px 10px 20px ;  
+       transform: rotate(120deg);
+       cursor: cell;
+ 
+     }
+    .sec-two h1{
+        text-align: center;
+        font-family: freestyle script;
+        padding: 20px;
+        font-size: 40px;
+    }
+    .salo{
+        display: flex;
+    }
+    .sec-three{
+        justify-content: center;
+        text-align: center;
+        margin: 10px;
+    }
+    .sec-three p{
+        justify-content: center;
+        text-align: center;
+        margin: 10px;
+    }
+    button{
+        font-size: 20px;
+        border: none;
+        color: white;
+        background-color: red;
+        border-radius: 10px;
+        width: 120px;
+        height: 40px;
+    }
+    button:hover{
+        font-size: 20px;
+        border: none;
+        color: white;
+        background-color: rgb(16, 16, 16);
+        border-radius: 10px;
+        width: 120px;
+        height: 40px;
+        cursor: pointer;
+      }
+
+
+
+
+
+      .sec-thre{
+        justify-content: space-around;
+        align-items: center;
+    }
+    .sec-thre img{
+       width: 200px;
+       height: 200px; 
+     margin-left: 10px;
+     border-radius: 20px 10px 20px ;
+    }
+    .sec-thre img:hover{
+        width: 200px;
+        height: 200px; 
+      margin-left: 10px;
+      border-radius: 20px 10px 20px ;  
+       transform: rotate(320deg);
+       cursor: cell;
+ 
+     }
+    .sec-thre h1{
+        text-align: center;
+        font-family: sans-serif;
+        padding: 20px;
+        font-size: 30px;
+    }
+    .salo{
+        display: flex;
+    }
+    .sec-thre{
+        justify-content: center;
+        text-align: center;
+        margin: 10px;
+    }
+    .sec-thre p{
+        justify-content: center;
+        text-align: center;
+        margin: 10px;
+    }
+    button:hover{
+        font-size: 20px;
+        border: none;
+        color: white;
+        background-color: red;
+        border-radius: 10px;
+        width: 120px;
+        height: 40px;
+    }
+    button{
+        font-size: 20px;
+        border: none;
+        color: white;
+        background-color: rgb(16, 16, 16);
+        border-radius: 10px;
+        width: 120px;
+        height: 40px;
+        cursor: pointer;
+    }
+    .sec-four{
+        text-align: center;
+        /* background: linear-gradient(-45deg, #00ff00, #00bfff, #ffffff, #000000 ); */
+        background: linear-gradient( -60deg, red, blue,white);
+        color: white;
+    }
+    .sec-four p {
+font-size: 10px;
+    }
+
+
+
+
+
+@media (max-width: 425px){
+    .sec-one{
+        display: block;
+        margin: 20px;
+    }
+    header{
+        font-size: 3px;
+        margin: 5px;
+    }
+    ul{
+        font-size: 20px;
+        margin: 1px;
+    }
+    li{
+        margin: 2px;
+
+    }
+    .div-one{
+        font-size: 5px;
+    }
+    .sec-one img{
+        margin-left: 20px;
+        height: 200px;
+    }
+    .sec-one h1{
+        font-size: 16px;
+    }
+    .sec-one p{
+        font-size: 10px;
+    }
+    .salo{
+        display: block;
+    }
+}
